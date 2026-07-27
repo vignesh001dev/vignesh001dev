@@ -1,23 +1,82 @@
-### 👨‍💻 About Me
-- 🔭 I'm a **Frontend Developer** skilled in **React.js, JavaScript, HTML, CSS, Tailwind CSS**
-- 🌱 Currently sharpening my **DSA & Problem Solving**
-- 💡 I enjoy turning designs into pixel-perfect, responsive websites
-- 🎯 Looking for **Frontend / Full-stack opportunities**
-- 📫 How to reach me: [Twitter](your-link) | [LinkedIn](your-link)
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:92FE9D&height=250&section=header&text=Vignesh%20Kumar&fontSize=50&fontColor=ffffff&animation=twinkling"/>
+</p>
 
-### 🛠️ Tech Stack
-![React](https://img.shields.io/badge/-React-black?style=flat-square&logo=react)
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
-![HTML5](https://img.shields.io/badge/-HTML5-black?style=flat-square&logo=html5)
-![CSS3](https://img.shields.io/badge/-CSS3-black?style=flat-square&logo=css3)
-![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-black?style=flat-square&logo=tailwindcss)
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Hi+There!+I'm+Vignesh+%F0%9F%91%8B;Frontend+Developer;React.js+%7C+JavaScript+%7C+Tailwind" />
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](your-link)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](your-link)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](your-link)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](your-link)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=30&pause=1000&color=61DAFB&center=true&vCenter=true&width=700&lines=Hi+👋,+I'm+Vignesh+Kumar;Frontend+Developer;React.js+Developer;JavaScript+Enthusiast;Always+Learning+New+Things+🚀"/>
+</p>
+
+<h3 align="center">💻 Frontend Developer | React.js | JavaScript | Tailwind CSS</h3>
+
+---
+
+## 👨‍💻 About Me
+
+- 🔭 Frontend Developer passionate about building modern web applications.
+- 🌱 Currently learning **React.js**, **DSA**, and **Problem Solving**.
+- 💡 I love creating responsive and user-friendly websites.
+- 🎯 Goal: Become a **Full Stack Developer**.
+- 📍 India
+
+---
+
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,react" />
+  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,react,git,github,vscode&theme=dark" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vignesh001dev&show_icons=true&theme=tokyonight&hide_border=true"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vignesh001dev&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=vignesh001dev&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=vignesh001dev&theme=tokyonight&no-frame=true&row=1&column=6"/>
+</p>
+
+---
+
+## 👀 Profile Views
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vignesh001dev&label=Profile%20Views&color=0e75b6&style=flat"/>
+</p>
+
+---
+
+## 📫 Connect With Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
+    <img src="https://skillicons.dev/icons?i=linkedin"/>
+  </a>
+  &nbsp;
+  <a href="https://twitter.com/YOUR-TWITTER">
+    <img src="https://skillicons.dev/icons?i=twitter"/>
+  </a>
+  &nbsp;
+  <a href="mailto:yourmail@example.com">
+    <img src="https://skillicons.dev/icons?i=gmail"/>
+  </a>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:92FE9D&height=120&section=footer"/>
 </p>
