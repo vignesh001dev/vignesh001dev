@@ -230,3 +230,92 @@ HTML • CSS • JavaScript • React.js • Tailwind CSS
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00DBDE,50:7F00FF,100:0F2027&height=180&section=footer"/>
 
 </p>
+🌊 Header
+https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,50:00DBDE,100:00F5FF&height=300&section=header&text=Vignesh%20Kumar&fontSize=60&fontColor=ffffff&animation=fadeIn
+
+⌨️ Typing Animation
+https://readme-typing-svg.demolab.com?font=Poppins&size=30&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=900&lines=Hi+👋,+I'm+Vignesh+Kumar;Frontend+Developer;React.js+Developer;JavaScript+Enthusiast;Building+Modern+Web+Applications;Always+Learning+New+Things+🚀
+
+💻 Programmer GIF
+https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif
+
+🎮 Coding GIF
+https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif
+
+🚀 Tech Stack Icons
+https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,nodejs,express,mongodb,git,github,vscode,figma,npm&perline=7
+
+📊 GitHub Stats
+https://github-readme-stats.vercel.app/api?username=vignesh001dev&show_icons=true&theme=tokyonight&hide_border=true
+
+🌍 Top Languages
+https://github-readme-stats.vercel.app/api/top-langs/?username=vignesh001dev&layout=compact&theme=tokyonight&hide_border=true
+
+🔥 GitHub Streak
+https://streak-stats.demolab.com?user=vignesh001dev&theme=tokyonight&hide_border=true
+
+📈 Activity Graph
+https://github-readme-activity-graph.vercel.app/graph?username=vignesh001dev&theme=tokyo-night&hide_border=true
+
+🏆 GitHub Trophies
+https://github-profile-trophy.vercel.app/?username=vignesh001dev&theme=tokyonight&row=1&column=6&no-frame=true
+
+👀 Profile Views
+https://komarev.com/ghpvc/?username=vignesh001dev&label=Profile%20Views&color=00F5FF&style=for-the-badge
+
+💬 Quote
+https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight
+
+🌊 Footer
+https://capsule-render.vercel.app/api?type=waving&color=0:00DBDE,50:7F00FF,100:0F2027&height=180&section=footer
+
+🐍 Snake Animation
+https://raw.githubusercontent.com/vignesh001dev/vignesh001dev/output/github-contribution-grid-snake-dark.svg
+
+📧 Gmail Icon
+https://skillicons.dev/icons?i=gmail
+
+💼 LinkedIn Icon
+https://skillicons.dev/icons?i=linkedin
+
+🐙 GitHub Icon
+https://skillicons.dev/icons?i=github
+
+⚛️ React Icon
+https://skillicons.dev/icons?i=react
+
+🟨 JavaScript Icon
+https://skillicons.dev/icons?i=js
+
+🟧 HTML Icon
+https://skillicons.dev/icons?i=html
+
+🔵 CSS Icon
+https://skillicons.dev/icons?i=css
+
+🌬 Tailwind Icon
+https://skillicons.dev/icons?i=tailwind
+
+🟢 Node.js Icon
+https://skillicons.dev/icons?i=nodejs
+
+🍃 MongoDB Icon
+https://skillicons.dev/icons?i=mongodb
+
+🚂 Express Icon
+https://skillicons.dev/icons?i=express
+
+🟣 Bootstrap Icon
+https://skillicons.dev/icons?i=bootstrap
+
+🛠 Git Icon
+https://skillicons.dev/icons?i=git
+
+💻 VS Code Icon
+https://skillicons.dev/icons?i=vscode
+
+🎨 Figma Icon
+https://skillicons.dev/icons?i=figma
+
+📦 NPM Icon
+https://skillicons.dev/icons?i=npm
